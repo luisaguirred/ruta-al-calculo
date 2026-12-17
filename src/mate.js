@@ -203,8 +203,37 @@
     return buenos >= 6;
   }
 
+  // Antiderivadas: iguales salvo una constante. Se permite escribir +C (o +c).
+  function salvoConstante(e1, e2) {
+    var vars = ['x', 'C', 'c'];
+    var a1 = analizar(e1, vars), a2 = analizar(e2, vars);
+    var dif = null, buenos = 0, semilla = 777;
+    function azar() { semilla = (semilla * 16807) % 2147483647; return semilla / 2147483647; }
+    for (var i = 0; i < 40 && buenos < 12; i++) {
+      var x = 0.15 + 3.7 * azar();
+      var ctx = { x: x, C: 0, c: 0 };
+      var a = evaluar(a1, ctx), b = evaluar(a2, ctx);
+      if (!isFinite(a) || !isFinite(b)) continue;
+      var d = a - b;
+      if (dif === null) dif = d;
+      else if (Math.abs(d - dif) > 1e-7 * Math.max(1, Math.abs(a), Math.abs(b))) return false;
+      buenos++;
+    }
+    return buenos >= 6;
+  }
+
+  // Límites: número, «infinito», «-infinito» o «no existe».
+  function limite(txt) {
+    var t = normalizar(txt).toLowerCase().replace(/\s+/g, '');
+    if (/^(noexiste|ne|dne)$/.test(t)) return 'ne';
+    if (/^\+?(inf|infinito|∞|oo)$/.test(t)) return 'inf';
+    if (/^-(inf|infinito|∞|oo)$/.test(t)) return '-inf';
+    return numero(txt);
+  }
+
   var Mate = { analizar: analizar, evaluar: evaluar, tex: tex, compilar: compilar,
-    numero: numero, cerca: cerca, equivalentes: equivalentes, normalizar: normalizar };
+    numero: numero, cerca: cerca, equivalentes: equivalentes, normalizar: normalizar,
+    salvoConstante: salvoConstante, limite: limite };
   if (typeof module !== 'undefined' && module.exports) module.exports = Mate;
   else raiz.Mate = Mate;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -17,7 +17,7 @@
     var vista = inp.parentNode.querySelector('.vista');
     if (!vista) return;
     var v = inp.value.trim();
-    if (!v || /^(ninguna|ninguno|no hay|no tiene)/i.test(v)) { vista.innerHTML = ''; vista.classList.remove('error'); return; }
+    if (!v || /^(ninguna|ninguno|no hay|no tiene|no existe|-?\s*infinito|-?inf)$/i.test(v)) { vista.innerHTML = ''; vista.classList.remove('error'); return; }
     try {
       var partes = vars ? [v] : v.split(/\s*[,;]\s*/).filter(Boolean);
       var tex = partes.map(function (p) { return Mate.tex(Mate.analizar(p, vars || [])); }).join(',\\; ');
@@ -76,6 +76,15 @@
     if (tipo === 'expresion') {
       Mate.compilar(inps[0].value, d.vars);
       return { ok: Mate.equivalentes(inps[0].value, d.r, d.vars), msg: '' };
+    }
+    if (tipo === 'antiderivada') {
+      Mate.analizar(inps[0].value, ['x', 'C', 'c']);
+      return { ok: Mate.salvoConstante(inps[0].value, d.r), msg: '' };
+    }
+    if (tipo === 'limite') {
+      var l = Mate.limite(inps[0].value);
+      if (typeof d.r === 'string' || typeof l === 'string') return { ok: l === d.r, msg: '' };
+      return { ok: cerca(l, d.r, d.tol), msg: '' };
     }
     if (tipo === 'opcion') {
       var sel = Array.prototype.map.call(el.querySelectorAll('.opciones input:checked'), function (x) { return +x.value; });
@@ -177,7 +186,7 @@
     var d = JSON.parse(el.dataset.r);
     var id = el.dataset.id, esAuto = el.dataset.nivel === 'auto';
     var retro = el.querySelector('.ej-retro');
-    var vars = el.dataset.tipo === 'expresion' ? d.vars : null;
+    var vars = el.dataset.tipo === 'expresion' ? d.vars : el.dataset.tipo === 'antiderivada' ? ['x', 'C', 'c'] : null;
     var inps = el.querySelectorAll('.ej-entrada input[type=text]');
 
     inps.forEach(function (inp) {

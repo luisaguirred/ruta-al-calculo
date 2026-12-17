@@ -96,7 +96,16 @@ function respuestaDe(ej, ctx) {
       const v = /^ninguna$/i.test(r.trim()) ? [] : lista(r).map(Mate.numero).sort((a, b) => a - b);
       return { R: v, datos: { r: v, tol: +(ej.meta.tolerancia || 1e-6) } };
     }
-    case 'expresion': Mate.compilar(r, ['x']); return { R: r, datos: { r, vars: ['x'] } };
+    case 'expresion': {
+      const vars = (ej.meta.variables || 'x').split(/\s*,\s*/);
+      Mate.analizar(r, vars);
+      return { R: r, datos: { r, vars } };
+    }
+    case 'antiderivada': Mate.analizar(r, ['x', 'C', 'c']); return { R: r, datos: { r } };
+    case 'limite': {
+      const v = Mate.limite(r);
+      return { R: v, datos: { r: v, tol: +(ej.meta.tolerancia || 1e-6) } };
+    }
     case 'opcion': {
       const ok = ej.opciones.map((o, i) => (o.ok ? i : -1)).filter((i) => i >= 0);
       if (!ok.length) throw new Error(`${ctx}: opción múltiple sin respuesta marcada [x]`);
@@ -122,6 +131,12 @@ function htmlEjercicio(ej, etiqueta, datos) {
     '<p class="ayuda">Separa los valores con coma. Si no hay ninguno, escribe <kbd>ninguna</kbd>.</p>';
   if (ej.tipo === 'expresion') ent = entrada(inline(ej.meta.etiqueta || '$f(x)=$'), 'ancho expr') +
     '<div class="teclas"><button type="button" data-t="x">x</button><button type="button" data-t="^2">x²</button><button type="button" data-t="^">^</button><button type="button" data-t="sqrt(">√</button><button type="button" data-t="(">(</button><button type="button" data-t=")">)</button></div>';
+  if (ej.tipo === 'antiderivada') ent = entrada(inline(ej.meta.etiqueta || '$F(x)=$'), 'ancho expr') +
+    '<div class="teclas"><button type="button" data-t="x">x</button><button type="button" data-t="^">^</button><button type="button" data-t="sqrt(">√</button><button type="button" data-t="ln(">ln</button><button type="button" data-t="e^(">eˣ</button><button type="button" data-t="+C">+C</button></div>' +
+    '<p class="ayuda">Se acepta cualquier antiderivada correcta, con o sin <kbd>+C</kbd>.</p>';
+  if (ej.tipo === 'limite') ent = entrada(inline(ej.meta.etiqueta || 'Límite:')) +
+    '<p class="ayuda">Escribe un número, <kbd>infinito</kbd>, <kbd>-infinito</kbd> o <kbd>no existe</kbd>.</p>';
+  if (ej.tipo === 'expresion' && (ej.meta.variables || '').includes('y')) ent = ent.replace('<button type="button" data-t="x">x</button>', '<button type="button" data-t="x">x</button><button type="button" data-t="y">y</button>');
   if (ej.tipo === 'opcion') {
     const tipo = datos.multiple ? 'checkbox' : 'radio';
     ent = '<div class="opciones">' + ej.opciones.map((o, i) =>
@@ -147,6 +162,7 @@ function renderTema(archivo, mapaTemas) {
   const cobertura = Object.fromEntries(casos.map((c) => [c.id, []]));
   const graficas = [];
   const ejercicios = [];
+  const verificados = { ejemplos: 0 };
   const cont = { basico: 0, intermedio: 0, reto: 0, auto: 0, ejemplo: 0 };
   const secciones = [];
   let actual = null, texto = [];
@@ -179,6 +195,12 @@ function renderTema(archivo, mapaTemas) {
   function renderBloque(tipo, args, src, where) {
     if (tipo === 'ejemplo') {
       cont.ejemplo++;
+      // Líneas @verificar dentro de un ejemplo: se comprueban y no se muestran.
+      src = src.split('\n').filter((l) => {
+        const m = /^@verificar\s+(.*)$/.exec(l);
+        if (m) { comprobar(m[1], null, `${where} ejemplo ${cont.ejemplo}`); verificados.ejemplos++; return false; }
+        return true;
+      }).join('\n');
       const [enun, ...sol] = src.split(/^---\s*$/m);
       return `<div class="caja ejemplo" id="ejemplo-${cont.ejemplo}"><h4>Ejemplo ${cont.ejemplo}${args.titulo ? '. ' + inline(args.titulo) : ''}</h4>${bloques(enun)}
 ${sol.length ? `<details class="resolucion"><summary>Ver resolución</summary>${bloques(sol.join('\n'))}</details>` : ''}</div>`;
@@ -240,7 +262,7 @@ ${args.titulo ? `<h4>${inline(args.titulo)}</h4>` : ''}<div class="tablero" id="
   for (const s of secciones) s.html = s.html.map((h) => (typeof h === 'function' ? h() : h));
   const sinCubrir = casos.filter((c) => !cobertura[c.id].length);
   if (sinCubrir.length) throw new Error(`${ctx}: casos sin ningún ejercicio: ${sinCubrir.map((c) => c.id).join(', ')}`);
-  return { meta, secciones, graficas, ejercicios, casos, cobertura };
+  return { meta, secciones, graficas, ejercicios, casos, cobertura, verificados };
 }
 
 // ---------- Plantilla común ----------
@@ -342,7 +364,7 @@ ${r.graficas.map((g) => `RAC.graficas[${JSON.stringify(g.id)}] = function (board
       titulo: `${id} ${r.meta.titulo || t.titulo} · Ruta al cálculo`, base: '../', cuerpo, scripts,
       extraHead: '<link rel="stylesheet" href="../vendor/jsxgraph/jsxgraph.css">', claseBody: 'pagina-tema',
     }));
-    console.log(`  tema ${id}: ${r.ejercicios.length} ejercicios comprobados, ${r.casos.length} casos cubiertos, ${r.graficas.length} gráficas`);
+    console.log(`  tema ${id}: ${r.ejercicios.length} ejercicios y ${r.verificados.ejemplos} datos de ejemplos comprobados, ${r.casos.length} casos cubiertos, ${r.graficas.length} gráficas`);
   }
 
   // Índice
