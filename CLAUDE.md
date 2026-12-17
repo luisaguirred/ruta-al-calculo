@@ -24,18 +24,26 @@ computadora, también sin internet.
 - **Gráficas interactivas:** JSXGraph 1.10.1 ya está en `vendor/jsxgraph/` (copiado de
   EduOffline). Deslizadores para parámetros, puntos que se arrastran, tangentes,
   sumas de Riemann, círculo unitario, etc.
-- **Fórmulas:** KaTeX (falta descargarlo a `vendor/katex/`, con sus fuentes).
+- **Fórmulas:** KaTeX 0.16.47 en `vendor/katex/` (solo fuentes woff2).
 - **Contenido separado del diseño:** cada tema en un archivo de contenido con el mismo
   formato, para poder exportar los ejercicios después a los bancos de EduOffline
   (`../EduPlay/V17Refactorizado`, ver su formato de reactivos) si algún día lo da en clase.
 - Plan acordado: **primero la estructura del sitio y UN tema completo de muestra
   (funciones cuadráticas)**; el maestro revisa estilo y profundidad antes de hacer los demás.
 
-## Formato propuesto (confirmar al empezar la siguiente sesión)
-Recomendación: contenido en Markdown con bloques especiales + un script de Node sin
-dependencias pesadas que genera las páginas HTML en `docs/` (lo que publica Pages).
-Alternativa sin compilación: un archivo JS por tema que un motor dibuja en el navegador
-(más fácil de publicar, más incómodo de escribir por las `\\` de LaTeX).
+## Formato (decidido el 17 de diciembre de 2026)
+Contenido en Markdown con bloques especiales (`content/temas/N.M-nombre.md`) y
+`node tools/build.mjs` (sin dependencias) genera `docs/`, que es lo que publica Pages.
+Guía completa del formato: **content/FORMATO.md**. El temario del índice se lee de PLAN.md.
+- El generador dibuja las fórmulas con KaTeX, evalúa el `@verificar` de cada ejercicio
+  (con métodos numéricos de `tools/verificar.mjs`) y exige que todos los `casos:` del tema
+  tengan al menos un ejercicio. Si algo falla, no genera el sitio.
+- `docs/` se vuelve a generar completo cada vez: no editar a mano.
+- Referencias: cada tema termina con «Referencias para verificar» (solo fuentes gratuitas).
+  `content/openstax-es.json` tiene la URL exacta de cada sección de OpenStax en español
+  (Precálculo 2ed, Cálculo vol. 1, 2 y 3).
+- Los ejercicios cubren **todos los casos posibles** del tema (pedido del maestro).
+- El temario incluye nivel ingeniería (bloques 10 a 18), también pedido por el maestro.
 
 Cada tema lleva, en este orden:
 1. **Para qué sirve** (dónde aparece en cálculo y en la vida real).

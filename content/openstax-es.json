@@ -1,0 +1,842 @@
+[
+ {
+  "libro": "Precálculo 2ed",
+  "licencia": "CC BY 4.0, gratis",
+  "secciones": [
+   {
+    "seccion": "1.1 Funciones y notación de funciones",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/1-1-funciones-y-notacion-de-funciones"
+   },
+   {
+    "seccion": "1.2 Dominio y rango",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/1-2-dominio-y-rango"
+   },
+   {
+    "seccion": "1.3 Tasas de variación y comportamiento de los gráficos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/1-3-tasas-de-variacion-y-comportamiento-de-los-graficos"
+   },
+   {
+    "seccion": "1.4 Composición de las funciones",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/1-4-composicion-de-las-funciones"
+   },
+   {
+    "seccion": "1.5 Transformación de funciones",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/1-5-transformacion-de-funciones"
+   },
+   {
+    "seccion": "1.6 Funciones de valor absoluto",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/1-6-funciones-de-valor-absoluto"
+   },
+   {
+    "seccion": "1.7 Funciones inversas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/1-7-funciones-inversas"
+   },
+   {
+    "seccion": "2.1 Funciones lineales",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/2-1-funciones-lineales"
+   },
+   {
+    "seccion": "2.2 Gráficos de funciones lineales",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/2-2-graficos-de-funciones-lineales"
+   },
+   {
+    "seccion": "2.3 Modelado con funciones lineales",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/2-3-modelado-con-funciones-lineales"
+   },
+   {
+    "seccion": "2.4 Ajuste de modelos lineales a los datos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/2-4-ajuste-de-modelos-lineales-a-los-datos"
+   },
+   {
+    "seccion": "3.1 Números complejos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-1-numeros-complejos"
+   },
+   {
+    "seccion": "3.2 Funciones cuadráticas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-2-funciones-cuadraticas"
+   },
+   {
+    "seccion": "3.3 Funciones potencia y funciones polinómicas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-3-funciones-potencia-y-funciones-polinomicas"
+   },
+   {
+    "seccion": "3.4 Gráfico de funciones polinómicas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-4-grafico-de-funciones-polinomicas"
+   },
+   {
+    "seccion": "3.5 Dividir polinomios",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-5-dividir-polinomios"
+   },
+   {
+    "seccion": "3.6 Ceros de funciones polinómicas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-6-ceros-de-funciones-polinomicas"
+   },
+   {
+    "seccion": "3.7 Funciones racionales",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-7-funciones-racionales"
+   },
+   {
+    "seccion": "3.8 Inversas y funciones radicales",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-8-inversas-y-funciones-radicales"
+   },
+   {
+    "seccion": "3.9 Modelado mediante la variación",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/3-9-modelado-mediante-la-variacion"
+   },
+   {
+    "seccion": "4.1 Funciones exponenciales",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/4-1-funciones-exponenciales"
+   },
+   {
+    "seccion": "4.2 Gráficos de funciones exponenciales",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/4-2-graficos-de-funciones-exponenciales"
+   },
+   {
+    "seccion": "4.3 Funciones logarítmicas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/4-3-funciones-logaritmicas"
+   },
+   {
+    "seccion": "4.4 Gráficos de funciones logarítmicas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/4-4-graficos-de-funciones-logaritmicas"
+   },
+   {
+    "seccion": "4.5 Propiedades logarítmicas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/4-5-propiedades-logaritmicas"
+   },
+   {
+    "seccion": "4.6 Ecuaciones exponenciales y logarítmicas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/4-6-ecuaciones-exponenciales-y-logaritmicas"
+   },
+   {
+    "seccion": "4.7 Modelos exponenciales y logarítmicos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/4-7-modelos-exponenciales-y-logaritmicos"
+   },
+   {
+    "seccion": "4.8 Ajustar modelos exponenciales a los datos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/4-8-ajustar-modelos-exponenciales-a-los-datos"
+   },
+   {
+    "seccion": "5.1 Ángulos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/5-1-angulos"
+   },
+   {
+    "seccion": "5.2 Círculo unitario: funciones seno y coseno",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/5-2-circulo-unitario-funciones-seno-y-coseno"
+   },
+   {
+    "seccion": "5.3 Las otras funciones trigonométricas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/5-3-las-otras-funciones-trigonometricas"
+   },
+   {
+    "seccion": "5.4 Trigonometría de triángulos rectángulos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/5-4-trigonometria-de-triangulos-rectangulos"
+   },
+   {
+    "seccion": "6.1 Gráficos de las funciones seno y coseno",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/6-1-graficos-de-las-funciones-seno-y-coseno"
+   },
+   {
+    "seccion": "6.2 Gráficos de las otras funciones trigonométricas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/6-2-graficos-de-las-otras-funciones-trigonometricas"
+   },
+   {
+    "seccion": "6.3 Funciones trigonométricas inversas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/6-3-funciones-trigonometricas-inversas"
+   },
+   {
+    "seccion": "7.1 Resolver ecuaciones trigonométricas con identidades",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/7-1-resolver-ecuaciones-trigonometricas-con-identidades"
+   },
+   {
+    "seccion": "7.2 Identidades de suma y resta",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/7-2-identidades-de-suma-y-resta"
+   },
+   {
+    "seccion": "7.3 Fórmulas del ángulo doble, el ángulo medio y la reducción",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/7-3-formulas-del-angulo-doble-el-angulo-medio-y-la-reduccion"
+   },
+   {
+    "seccion": "7.4 Fórmulas de suma a producto y de producto a suma",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/7-4-formulas-de-suma-a-producto-y-de-producto-a-suma"
+   },
+   {
+    "seccion": "7.5 Resolver ecuaciones trigonométricas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/7-5-resolver-ecuaciones-trigonometricas"
+   },
+   {
+    "seccion": "7.6 Modelado con funciones trigonométricas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/7-6-modelado-con-funciones-trigonometricas"
+   },
+   {
+    "seccion": "8.1 Triángulos no rectángulos: ley de senos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/8-1-triangulos-no-rectangulos-ley-de-senos"
+   },
+   {
+    "seccion": "8.2 Triángulos no rectángulos: ley de cosenos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/8-2-triangulos-no-rectangulos-ley-de-cosenos"
+   },
+   {
+    "seccion": "8.3 Coordenadas polares",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/8-3-coordenadas-polares"
+   },
+   {
+    "seccion": "8.4 Coordenadas polares: gráficos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/8-4-coordenadas-polares-graficos"
+   },
+   {
+    "seccion": "8.5 Forma polar de los números complejos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/8-5-forma-polar-de-los-numeros-complejos"
+   },
+   {
+    "seccion": "8.6 Ecuaciones paramétricas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/8-6-ecuaciones-parametricas"
+   },
+   {
+    "seccion": "8.7 Ecuaciones paramétricas: gráficos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/8-7-ecuaciones-parametricas-graficos"
+   },
+   {
+    "seccion": "8.8 Vectores",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/8-8-vectores"
+   },
+   {
+    "seccion": "9.1 Sistemas de ecuaciones lineales: dos variables",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/9-1-sistemas-de-ecuaciones-lineales-dos-variables"
+   },
+   {
+    "seccion": "9.2 Sistemas de ecuaciones lineales: tres variables",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/9-2-sistemas-de-ecuaciones-lineales-tres-variables"
+   },
+   {
+    "seccion": "9.3 Sistemas de ecuaciones e inecuaciones no lineales: dos variables",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/9-3-sistemas-de-ecuaciones-e-inecuaciones-no-lineales-dos-variables"
+   },
+   {
+    "seccion": "9.4 Fracciones parciales",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/9-4-fracciones-parciales"
+   },
+   {
+    "seccion": "9.5 Matrices y operaciones con matrices",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/9-5-matrices-y-operaciones-con-matrices"
+   },
+   {
+    "seccion": "9.6 Resolver sistemas con eliminación de Gauss-Jordan",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/9-6-resolver-sistemas-con-eliminacion-de-gauss-jordan"
+   },
+   {
+    "seccion": "9.7 Resolver sistemas con inversas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/9-7-resolver-sistemas-con-inversas"
+   },
+   {
+    "seccion": "9.8 Resolver sistemas con la regla de Cramer",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/9-8-resolver-sistemas-con-la-regla-de-cramer"
+   },
+   {
+    "seccion": "10.1 La elipse",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/10-1-la-elipse"
+   },
+   {
+    "seccion": "10.2 La hipérbola",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/10-2-la-hiperbola"
+   },
+   {
+    "seccion": "10.3 La parábola",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/10-3-la-parabola"
+   },
+   {
+    "seccion": "10.4 Rotación de ejes",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/10-4-rotacion-de-ejes"
+   },
+   {
+    "seccion": "10.5 Secciones cónicas en coordenadas polares",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/10-5-secciones-conicas-en-coordenadas-polares"
+   },
+   {
+    "seccion": "11.1 Secuencias y sus notaciones",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/11-1-secuencias-y-sus-notaciones"
+   },
+   {
+    "seccion": "11.2 Secuencias aritméticas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/11-2-secuencias-aritmeticas"
+   },
+   {
+    "seccion": "11.3 Secuencias geométricas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/11-3-secuencias-geometricas"
+   },
+   {
+    "seccion": "11.4 Series y sus notaciones",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/11-4-series-y-sus-notaciones"
+   },
+   {
+    "seccion": "11.5 Principios de conteo",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/11-5-principios-de-conteo"
+   },
+   {
+    "seccion": "11.6 Teorema del binomio",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/11-6-teorema-del-binomio"
+   },
+   {
+    "seccion": "11.7 Probabilidad",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/11-7-probabilidad"
+   },
+   {
+    "seccion": "12.1 Hallar los límites: enfoques numéricos y gráficos",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/12-1-hallar-los-limites-enfoques-numericos-y-graficos"
+   },
+   {
+    "seccion": "12.2 Hallar los límites: propiedades de los límites",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/12-2-hallar-los-limites-propiedades-de-los-limites"
+   },
+   {
+    "seccion": "12.3 Continuidad",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/12-3-continuidad"
+   },
+   {
+    "seccion": "12.4 Derivadas",
+    "url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/12-4-derivadas"
+   }
+  ]
+ },
+ {
+  "libro": "Cálculo volumen 1",
+  "licencia": "CC BY 4.0, gratis",
+  "secciones": [
+   {
+    "seccion": "1.1 Repaso de las funciones",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-1-repaso-de-las-funciones"
+   },
+   {
+    "seccion": "1.2 Clases básicas de funciones",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-2-clases-basicas-de-funciones"
+   },
+   {
+    "seccion": "1.3 Funciones trigonométricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-3-funciones-trigonometricas"
+   },
+   {
+    "seccion": "1.4 Funciones inversas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-4-funciones-inversas"
+   },
+   {
+    "seccion": "1.5 Funciones exponenciales y logarítmicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-5-funciones-exponenciales-y-logaritmicas"
+   },
+   {
+    "seccion": "2.1 Un repaso previo del cálculo",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-1-un-repaso-previo-del-calculo"
+   },
+   {
+    "seccion": "2.2 El límite de una función",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-2-el-limite-de-una-funcion"
+   },
+   {
+    "seccion": "2.3 Las leyes de los límites",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-3-las-leyes-de-los-limites"
+   },
+   {
+    "seccion": "2.4 Continuidad",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-4-continuidad"
+   },
+   {
+    "seccion": "2.5 La definición precisa de un límite",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/2-5-la-definicion-precisa-de-un-limite"
+   },
+   {
+    "seccion": "3.1 Definir la derivada",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-1-definir-la-derivada"
+   },
+   {
+    "seccion": "3.2 La derivada como función",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-2-la-derivada-como-funcion"
+   },
+   {
+    "seccion": "3.3 Reglas de diferenciación",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-3-reglas-de-diferenciacion"
+   },
+   {
+    "seccion": "3.4 Las derivadas como tasas de cambio",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-4-las-derivadas-como-tasas-de-cambio"
+   },
+   {
+    "seccion": "3.5 Derivadas de funciones trigonométricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-5-derivadas-de-funciones-trigonometricas"
+   },
+   {
+    "seccion": "3.6 La regla de la cadena",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-6-la-regla-de-la-cadena"
+   },
+   {
+    "seccion": "3.7 Derivadas de funciones inversas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-7-derivadas-de-funciones-inversas"
+   },
+   {
+    "seccion": "3.8 Diferenciación implícita",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-8-diferenciacion-implicita"
+   },
+   {
+    "seccion": "3.9 Derivadas de funciones exponenciales y logarítmicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/3-9-derivadas-de-funciones-exponenciales-y-logaritmicas"
+   },
+   {
+    "seccion": "4.1 Tasas relacionadas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-1-tasas-relacionadas"
+   },
+   {
+    "seccion": "4.2 Aproximaciones lineales y diferenciales",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-2-aproximaciones-lineales-y-diferenciales"
+   },
+   {
+    "seccion": "4.3 Máximos y mínimos",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-3-maximos-y-minimos"
+   },
+   {
+    "seccion": "4.4 El teorema del valor medio",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-4-el-teorema-del-valor-medio"
+   },
+   {
+    "seccion": "4.5 Las derivadas y la forma de un gráfico",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-5-las-derivadas-y-la-forma-de-un-grafico"
+   },
+   {
+    "seccion": "4.6 Límites al infinito y asíntotas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-6-limites-al-infinito-y-asintotas"
+   },
+   {
+    "seccion": "4.7 Problemas de optimización aplicados",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-7-problemas-de-optimizacion-aplicados"
+   },
+   {
+    "seccion": "4.8 La regla de L'Hôpital",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-8-la-regla-de-lhopital"
+   },
+   {
+    "seccion": "4.9 Método de Newton",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-9-metodo-de-newton"
+   },
+   {
+    "seccion": "4.10 Antiderivadas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/4-10-antiderivadas"
+   },
+   {
+    "seccion": "5.1 Aproximación de áreas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-1-aproximacion-de-areas"
+   },
+   {
+    "seccion": "5.2 La integral definida",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-2-la-integral-definida"
+   },
+   {
+    "seccion": "5.3 El teorema fundamental del cálculo",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-3-el-teorema-fundamental-del-calculo"
+   },
+   {
+    "seccion": "5.4 Fórmulas de integración y el teorema del cambio neto",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-4-formulas-de-integracion-y-el-teorema-del-cambio-neto"
+   },
+   {
+    "seccion": "5.5 Sustitución",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-5-sustitucion"
+   },
+   {
+    "seccion": "5.6 Integrales con funciones exponenciales y logarítmicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-6-integrales-con-funciones-exponenciales-y-logaritmicas"
+   },
+   {
+    "seccion": "5.7 Integrales que resultan en funciones trigonométricas inversas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/5-7-integrales-que-resultan-en-funciones-trigonometricas-inversas"
+   },
+   {
+    "seccion": "6.1 Áreas entre curvas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-1-areas-entre-curvas"
+   },
+   {
+    "seccion": "6.2 Determinar los volúmenes mediante el corte",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-2-determinar-los-volumenes-mediante-el-corte"
+   },
+   {
+    "seccion": "6.3 Volúmenes de revolución: capas cilíndricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-3-volumenes-de-revolucion-capas-cilindricas"
+   },
+   {
+    "seccion": "6.4 Longitud del arco de una curva y superficie",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-4-longitud-del-arco-de-una-curva-y-superficie"
+   },
+   {
+    "seccion": "6.5 Aplicaciones físicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-5-aplicaciones-fisicas"
+   },
+   {
+    "seccion": "6.6 Momentos y centros de masa",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-6-momentos-y-centros-de-masa"
+   },
+   {
+    "seccion": "6.7 Integrales, funciones exponenciales y logaritmos",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-7-integrales-funciones-exponenciales-y-logaritmos"
+   },
+   {
+    "seccion": "6.8 Crecimiento y decaimiento exponencial",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-8-crecimiento-y-decaimiento-exponencial"
+   },
+   {
+    "seccion": "6.9 Cálculo de las funciones hiperbólicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/6-9-calculo-de-las-funciones-hiperbolicas"
+   }
+  ]
+ },
+ {
+  "libro": "Cálculo volumen 2",
+  "licencia": "CC BY 4.0, gratis",
+  "secciones": [
+   {
+    "seccion": "1.1 Aproximación de áreas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/1-1-aproximacion-de-areas"
+   },
+   {
+    "seccion": "1.2 La integral definida",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/1-2-la-integral-definida"
+   },
+   {
+    "seccion": "1.3 El teorema fundamental del cálculo",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/1-3-el-teorema-fundamental-del-calculo"
+   },
+   {
+    "seccion": "1.4 Fórmulas de integración y el teorema del cambio neto",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/1-4-formulas-de-integracion-y-el-teorema-del-cambio-neto"
+   },
+   {
+    "seccion": "1.5 Sustitución",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/1-5-sustitucion"
+   },
+   {
+    "seccion": "1.6 Integrales con funciones exponenciales y logarítmicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/1-6-integrales-con-funciones-exponenciales-y-logaritmicas"
+   },
+   {
+    "seccion": "1.7 Integrales que resultan en funciones trigonométricas inversas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/1-7-integrales-que-resultan-en-funciones-trigonometricas-inversas"
+   },
+   {
+    "seccion": "2.1 Áreas entre curvas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-1-areas-entre-curvas"
+   },
+   {
+    "seccion": "2.2 Determinar los volúmenes mediante el corte",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-2-determinar-los-volumenes-mediante-el-corte"
+   },
+   {
+    "seccion": "2.3 Volúmenes de revolución: capas cilíndricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-3-volumenes-de-revolucion-capas-cilindricas"
+   },
+   {
+    "seccion": "2.4 Longitud del arco de una curva y superficie",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-4-longitud-del-arco-de-una-curva-y-superficie"
+   },
+   {
+    "seccion": "2.5 Aplicaciones físicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-5-aplicaciones-fisicas"
+   },
+   {
+    "seccion": "2.6 Momentos y centros de masa",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-6-momentos-y-centros-de-masa"
+   },
+   {
+    "seccion": "2.7 Integrales, funciones exponenciales y logaritmos",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-7-integrales-funciones-exponenciales-y-logaritmos"
+   },
+   {
+    "seccion": "2.8 Crecimiento y decaimiento exponencial",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-8-crecimiento-y-decaimiento-exponencial"
+   },
+   {
+    "seccion": "2.9 Cálculo de las funciones hiperbólicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/2-9-calculo-de-las-funciones-hiperbolicas"
+   },
+   {
+    "seccion": "3.1 Integración por partes",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/3-1-integracion-por-partes"
+   },
+   {
+    "seccion": "3.2 Integrales trigonométricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/3-2-integrales-trigonometricas"
+   },
+   {
+    "seccion": "3.3 Sustitución trigonométrica",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/3-3-sustitucion-trigonometrica"
+   },
+   {
+    "seccion": "3.4 Fracciones parciales",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/3-4-fracciones-parciales"
+   },
+   {
+    "seccion": "3.5 Otras estrategias de integración",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/3-5-otras-estrategias-de-integracion"
+   },
+   {
+    "seccion": "3.6 Integración numérica",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/3-6-integracion-numerica"
+   },
+   {
+    "seccion": "3.7 Integrales impropias",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/3-7-integrales-impropias"
+   },
+   {
+    "seccion": "4.1 Fundamentos de las ecuaciones diferenciales",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/4-1-fundamentos-de-las-ecuaciones-diferenciales"
+   },
+   {
+    "seccion": "4.2 Campos de direcciones y métodos numéricos",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/4-2-campos-de-direcciones-y-metodos-numericos"
+   },
+   {
+    "seccion": "4.3 Ecuaciones separables",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/4-3-ecuaciones-separables"
+   },
+   {
+    "seccion": "4.4 La ecuación logística",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/4-4-la-ecuacion-logistica"
+   },
+   {
+    "seccion": "4.5 Ecuaciones lineales de primer orden",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/4-5-ecuaciones-lineales-de-primer-orden"
+   },
+   {
+    "seccion": "5.1 Secuencias",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/5-1-secuencias"
+   },
+   {
+    "seccion": "5.2 Serie infinita",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/5-2-serie-infinita"
+   },
+   {
+    "seccion": "5.3 Las pruebas de divergencia e integral",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/5-3-las-pruebas-de-divergencia-e-integral"
+   },
+   {
+    "seccion": "5.4 Pruebas de comparación",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/5-4-pruebas-de-comparacion"
+   },
+   {
+    "seccion": "5.5 Series alternadas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/5-5-series-alternadas"
+   },
+   {
+    "seccion": "5.6 Criterios del cociente y la raíz",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/5-6-criterios-del-cociente-y-la-raiz"
+   },
+   {
+    "seccion": "6.1 Series y funciones de potencia",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/6-1-series-y-funciones-de-potencia"
+   },
+   {
+    "seccion": "6.2 Propiedades de las series de potencia",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/6-2-propiedades-de-las-series-de-potencia"
+   },
+   {
+    "seccion": "6.3 Series de Taylor y Maclaurin",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/6-3-series-de-taylor-y-maclaurin"
+   },
+   {
+    "seccion": "6.4 Trabajar con la serie de Taylor",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/6-4-trabajar-con-la-serie-de-taylor"
+   },
+   {
+    "seccion": "7.1 Ecuaciones paramétricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/7-1-ecuaciones-parametricas"
+   },
+   {
+    "seccion": "7.2 Cálculo de curvas paramétricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/7-2-calculo-de-curvas-parametricas"
+   },
+   {
+    "seccion": "7.3 Coordenadas polares",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/7-3-coordenadas-polares"
+   },
+   {
+    "seccion": "7.4 Área y longitud de arco en coordenadas polares",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/7-4-area-y-longitud-de-arco-en-coordenadas-polares"
+   },
+   {
+    "seccion": "7.5 Secciones cónicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-2/pages/7-5-secciones-conicas"
+   }
+  ]
+ },
+ {
+  "libro": "Cálculo volumen 3",
+  "licencia": "CC BY 4.0, gratis",
+  "secciones": [
+   {
+    "seccion": "1.1 Ecuaciones paramétricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/1-1-ecuaciones-parametricas"
+   },
+   {
+    "seccion": "1.2 Cálculo de curvas paramétricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/1-2-calculo-de-curvas-parametricas"
+   },
+   {
+    "seccion": "1.3 Coordenadas polares",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/1-3-coordenadas-polares"
+   },
+   {
+    "seccion": "1.4 Área y longitud de arco en coordenadas polares",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/1-4-area-y-longitud-de-arco-en-coordenadas-polares"
+   },
+   {
+    "seccion": "1.5 Secciones cónicas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/1-5-secciones-conicas"
+   },
+   {
+    "seccion": "2.1 Vectores en el plano",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/2-1-vectores-en-el-plano"
+   },
+   {
+    "seccion": "2.2 Vectores en tres dimensiones",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/2-2-vectores-en-tres-dimensiones"
+   },
+   {
+    "seccion": "2.3 El producto escalar",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/2-3-el-producto-escalar"
+   },
+   {
+    "seccion": "2.4 El producto vectorial",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/2-4-el-producto-vectorial"
+   },
+   {
+    "seccion": "2.5 Ecuaciones de líneas y planos en el espacio",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/2-5-ecuaciones-de-lineas-y-planos-en-el-espacio"
+   },
+   {
+    "seccion": "2.6 Superficies cuádricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/2-6-superficies-cuadricas"
+   },
+   {
+    "seccion": "2.7 Coordenadas cilíndricas y esféricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/2-7-coordenadas-cilindricas-y-esfericas"
+   },
+   {
+    "seccion": "3.1 Funciones de valores vectoriales y curvas en el espacio",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/3-1-funciones-de-valores-vectoriales-y-curvas-en-el-espacio"
+   },
+   {
+    "seccion": "3.2 Cálculo de funciones de valor vectorial",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/3-2-calculo-de-funciones-de-valor-vectorial"
+   },
+   {
+    "seccion": "3.3 Longitud de arco y curvatura",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/3-3-longitud-de-arco-y-curvatura"
+   },
+   {
+    "seccion": "3.4 Movimiento en el espacio",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/3-4-movimiento-en-el-espacio"
+   },
+   {
+    "seccion": "4.1 Funciones de varias variables",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/4-1-funciones-de-varias-variables"
+   },
+   {
+    "seccion": "4.2 Límites y continuidad",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/4-2-limites-y-continuidad"
+   },
+   {
+    "seccion": "4.3 Derivadas parciales",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/4-3-derivadas-parciales"
+   },
+   {
+    "seccion": "4.4 Planos tangentes y aproximaciones lineales",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/4-4-planos-tangentes-y-aproximaciones-lineales"
+   },
+   {
+    "seccion": "4.5 La regla de la cadena",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/4-5-la-regla-de-la-cadena"
+   },
+   {
+    "seccion": "4.6 Derivadas direccionales y el gradiente",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/4-6-derivadas-direccionales-y-el-gradiente"
+   },
+   {
+    "seccion": "4.7 Problemas con máximos/mínimos",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/4-7-problemas-con-maximos-minimos"
+   },
+   {
+    "seccion": "4.8 Multiplicadores de Lagrange",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/4-8-multiplicadores-de-lagrange"
+   },
+   {
+    "seccion": "5.1 Integrales dobles sobre regiones rectangulares",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/5-1-integrales-dobles-sobre-regiones-rectangulares"
+   },
+   {
+    "seccion": "5.2 Integrales dobles sobre regiones generales",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/5-2-integrales-dobles-sobre-regiones-generales"
+   },
+   {
+    "seccion": "5.3 Integrales dobles en coordenadas polares",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/5-3-integrales-dobles-en-coordenadas-polares"
+   },
+   {
+    "seccion": "5.4 Integrales triples",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/5-4-integrales-triples"
+   },
+   {
+    "seccion": "5.5 Integrales triples en coordenadas cilíndricas y esféricas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/5-5-integrales-triples-en-coordenadas-cilindricas-y-esfericas"
+   },
+   {
+    "seccion": "5.6 Cálculo de centros de masa y momentos de inercia",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/5-6-calculo-de-centros-de-masa-y-momentos-de-inercia"
+   },
+   {
+    "seccion": "5.7 Cambio de variables en integrales múltiples",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/5-7-cambio-de-variables-en-integrales-multiples"
+   },
+   {
+    "seccion": "6.1 Campos vectoriales",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/6-1-campos-vectoriales"
+   },
+   {
+    "seccion": "6.2 Integrales de línea",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/6-2-integrales-de-linea"
+   },
+   {
+    "seccion": "6.3 Campos vectoriales conservativos",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/6-3-campos-vectoriales-conservativos"
+   },
+   {
+    "seccion": "6.4 Teorema de Green",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/6-4-teorema-de-green"
+   },
+   {
+    "seccion": "6.5 Divergencia y rizo",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/6-5-divergencia-y-rizo"
+   },
+   {
+    "seccion": "6.6 Integrales de superficie",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/6-6-integrales-de-superficie"
+   },
+   {
+    "seccion": "6.7 Teorema de Stokes",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/6-7-teorema-de-stokes"
+   },
+   {
+    "seccion": "6.8 El teorema de la divergencia",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/6-8-el-teorema-de-la-divergencia"
+   },
+   {
+    "seccion": "7.1 Ecuaciones lineales de segundo orden",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/7-1-ecuaciones-lineales-de-segundo-orden"
+   },
+   {
+    "seccion": "7.2 Ecuaciones lineales no homogéneas",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/7-2-ecuaciones-lineales-no-homogeneas"
+   },
+   {
+    "seccion": "7.3 Aplicaciones",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/7-3-aplicaciones"
+   },
+   {
+    "seccion": "7.4 Soluciones de ecuaciones diferenciales mediante series",
+    "url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/7-4-soluciones-de-ecuaciones-diferenciales-mediante-series"
+   }
+  ]
+ }
+]

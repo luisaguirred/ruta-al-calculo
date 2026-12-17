@@ -5,11 +5,16 @@ Orden pensado para estudiar de arriba hacia abajo; cada bloque termina con una
 autoevaluación que dice si ya se puede pasar al siguiente.
 
 ## Siguiente paso
-- [ ] Confirmar el formato del contenido (ver CLAUDE.md) y armar la estructura del sitio:
-      índice con avance, página de tema, KaTeX y JSXGraph locales, tema claro/oscuro,
+- Regla para todos los temas: los ejercicios cubren **todos los casos posibles** del tema.
+  Cada tema declara su lista de casos y el generador del sitio se niega a publicarlo si
+  algún caso queda sin ejercicio. Cada tema lleva al final **referencias gratuitas** para
+  verificar la información.
+- [x] Estructura del sitio (17 dic 2026): Markdown + `node tools/build.mjs` → `docs/`.
+      Índice con avance, página de tema, KaTeX y JSXGraph locales, tema claro/oscuro,
       ejercicios que se califican solos, avance en el navegador, PWA sin internet.
-- [ ] Tema de muestra completo: **3.4 Funciones cuadráticas**. El maestro revisa estilo,
-      profundidad y tipo de ejercicios antes de seguir.
+- [ ] Tema de muestra **3.4 Funciones cuadráticas**: escrito (6 gráficas, 11 ejemplos,
+      33 ejercicios + 6 de autoevaluación, 24 casos cubiertos, todo comprobado).
+      **Falta que el maestro lo revise** (estilo, profundidad, tipo de ejercicios).
 - [ ] Crear el repositorio en GitHub y activar GitHub Pages (cuando el maestro lo confirme).
 
 ## 0. Diagnóstico
@@ -64,7 +69,8 @@ autoevaluación que dice si ya se puede pasar al siguiente.
 - [ ] 5.6 Ecuaciones trigonométricas
 - [ ] 5.7 Funciones trigonométricas inversas
 - [ ] 5.8 Leyes de senos y cosenos
-- [ ] 5.9 Autoevaluación del bloque
+- [ ] 5.9 Números complejos: forma binómica, forma polar, fórmula de Euler (base para ecuaciones diferenciales)
+- [ ] 5.10 Autoevaluación del bloque
 
 ## 6. Geometría analítica
 - [ ] 6.1 Distancia, punto medio, pendiente
@@ -97,7 +103,9 @@ autoevaluación que dice si ya se puede pasar al siguiente.
 - [ ] 8.10 Trazado de curvas
 - [ ] 8.11 Optimización
 - [ ] 8.12 Regla de L'Hôpital
-- [ ] 8.13 Autoevaluación del bloque
+- [ ] 8.13 Aproximación lineal, diferenciales y método de Newton
+- [ ] 8.14 Teorema del valor medio
+- [ ] 8.15 Autoevaluación del bloque
 
 ## 9. Cálculo integral
 - [ ] 9.1 Antiderivadas e integral indefinida
@@ -112,7 +120,90 @@ autoevaluación que dice si ya se puede pasar al siguiente.
 - [ ] 9.10 Área entre curvas
 - [ ] 9.11 Volúmenes de sólidos de revolución
 - [ ] 9.12 Otras aplicaciones (trabajo, valor promedio)
-- [ ] 9.13 Autoevaluación del bloque
+- [ ] 9.13 Funciones hiperbólicas
+- [ ] 9.14 Autoevaluación del bloque
+
+# Nivel ingeniería (cálculo de 2.º a 4.º semestre)
+Referencia principal gratuita: OpenStax Cálculo volumen 2 y 3 en español (enlaces exactos por
+sección en `content/openstax-es.json`). Para Laplace y Fourier: Paul's Online Math Notes y
+MIT OpenCourseWare 18.03 (en inglés, gratis).
+
+## 10. Integración avanzada y aplicaciones
+- [ ] 10.1 Integración numérica (trapecio, Simpson) y estimación del error
+- [ ] 10.2 Integrales impropias (límites infinitos y funciones no acotadas)
+- [ ] 10.3 Longitud de arco y área de superficie de revolución
+- [ ] 10.4 Aplicaciones físicas: trabajo, fuerza hidrostática, centro de masa
+- [ ] 10.5 Autoevaluación del bloque
+
+## 11. Sucesiones y series
+- [ ] 11.1 Sucesiones: límite, monotonía, acotamiento
+- [ ] 11.2 Series infinitas; serie geométrica y telescópica
+- [ ] 11.3 Criterios de convergencia (divergencia, integral, comparación, alternadas, cociente, raíz)
+- [ ] 11.4 Series de potencias: radio e intervalo de convergencia
+- [ ] 11.5 Series de Taylor y Maclaurin; error de aproximación
+- [ ] 11.6 Introducción a las series de Fourier
+- [ ] 11.7 Autoevaluación del bloque
+
+## 12. Ecuaciones paramétricas y coordenadas polares
+- [ ] 12.1 Curvas paramétricas: derivadas, área y longitud de arco
+- [ ] 12.2 Coordenadas polares: gráficas, área y longitud de arco
+- [ ] 12.3 Autoevaluación del bloque
+
+## 13. Vectores y geometría del espacio
+- [ ] 13.1 Vectores en el plano y en el espacio
+- [ ] 13.2 Producto punto y producto cruz (proyecciones, trabajo, torque)
+- [ ] 13.3 Rectas y planos en el espacio
+- [ ] 13.4 Superficies cuádricas; coordenadas cilíndricas y esféricas
+- [ ] 13.5 Funciones vectoriales: derivada, longitud de arco, curvatura, movimiento
+- [ ] 13.6 Autoevaluación del bloque
+
+## 14. Cálculo diferencial de varias variables
+- [ ] 14.1 Funciones de varias variables, curvas de nivel, límites y continuidad
+- [ ] 14.2 Derivadas parciales y derivadas de orden superior
+- [ ] 14.3 Plano tangente, aproximación lineal y diferencial total
+- [ ] 14.4 Regla de la cadena multivariable
+- [ ] 14.5 Gradiente y derivada direccional
+- [ ] 14.6 Máximos y mínimos (criterio de la segunda derivada)
+- [ ] 14.7 Multiplicadores de Lagrange
+- [ ] 14.8 Autoevaluación del bloque
+
+## 15. Integrales múltiples
+- [ ] 15.1 Integrales dobles en regiones rectangulares y generales
+- [ ] 15.2 Integrales dobles en coordenadas polares
+- [ ] 15.3 Integrales triples; coordenadas cilíndricas y esféricas
+- [ ] 15.4 Cambio de variables y jacobiano
+- [ ] 15.5 Aplicaciones: masa, centro de masa, momentos de inercia
+- [ ] 15.6 Autoevaluación del bloque
+
+## 16. Cálculo vectorial
+- [ ] 16.1 Campos vectoriales; campos conservativos y función potencial
+- [ ] 16.2 Integrales de línea (trabajo y circulación)
+- [ ] 16.3 Teorema de Green
+- [ ] 16.4 Divergencia y rotacional
+- [ ] 16.5 Integrales de superficie y flujo
+- [ ] 16.6 Teorema de Stokes y teorema de la divergencia
+- [ ] 16.7 Autoevaluación del bloque
+
+## 17. Ecuaciones diferenciales
+- [ ] 17.1 Conceptos básicos, campos de direcciones, método de Euler
+- [ ] 17.2 Ecuaciones separables (crecimiento, enfriamiento, mezclas)
+- [ ] 17.3 Ecuación logística
+- [ ] 17.4 Lineales de primer orden (factor integrante; circuitos RC y RL)
+- [ ] 17.5 Ecuaciones exactas
+- [ ] 17.6 Lineales de segundo orden homogéneas con coeficientes constantes (raíces reales distintas, repetidas y complejas)
+- [ ] 17.7 No homogéneas: coeficientes indeterminados y variación de parámetros
+- [ ] 17.8 Aplicaciones: vibraciones mecánicas (resorte-masa, amortiguamiento, resonancia) y circuitos RLC
+- [ ] 17.9 Transformada de Laplace y su aplicación a ecuaciones diferenciales
+- [ ] 17.10 Sistemas de ecuaciones diferenciales lineales
+- [ ] 17.11 Soluciones por series de potencias
+- [ ] 17.12 Autoevaluación del bloque
+
+## 18. Álgebra lineal de apoyo
+- [ ] 18.1 Matrices y operaciones
+- [ ] 18.2 Determinantes y regla de Cramer
+- [ ] 18.3 Eliminación de Gauss-Jordan e inversa
+- [ ] 18.4 Valores y vectores propios (para sistemas de ecuaciones diferenciales)
+- [ ] 18.5 Autoevaluación del bloque
 
 ## Extras (cuando el temario esté completo)
 - [ ] Hoja de fórmulas por bloque, imprimible
