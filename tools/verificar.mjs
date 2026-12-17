@@ -189,11 +189,29 @@ const equiv = (a, b) => Mate.equivalentes(a, b, ['x']);
 const pasaPor = (s, x, y) => cerca(F(s)(x), y);
 
 const equivXY = (a, b) => Mate.equivalentes(a, b, ['x', 'y']);
+// Derivación implícita: para F(x, y) = 0, dy/dx = -Fx/Fy (parciales numéricas).
+function pendImplicita(Fs, x, y, h = 1e-4) {
+  const G = Mate.compilar(Fs, ['x', 'y']);
+  const Fx = (G(x + h, y) - G(x - h, y)) / (2 * h), Fy = (G(x, y + h) - G(x, y - h)) / (2 * h);
+  return -Fx / Fy;
+}
+// ¿R(x, y) es dy/dx para la curva F(x, y) = 0? Se compara en puntos (x, y) cualesquiera.
+function esImplicita(R, Fs, puntos = [[1.3, 0.7], [-0.6, 1.9], [2.2, -1.1], [0.4, 0.9], [-1.7, -0.8], [1.1, 2.4]]) {
+  const g = Mate.compilar(R, ['x', 'y']);
+  let ok = 0;
+  for (const [x, y] of puntos) {
+    const a = pendImplicita(Fs, x, y), b = g(x, y);
+    if (!isFinite(a) || !isFinite(b)) continue;
+    if (Math.abs(a - b) > 1e-5 * Math.max(1, Math.abs(a))) return false;
+    ok++;
+  }
+  return ok >= 4;
+}
 const salvoC = (a, b) => Mate.salvoConstante(a, b);
 
 export const ayudas = { F, cerca, vertice, raices, coefs, esCuadratica, disc, equiv, pasaPor, Mate,
   deriv, deriv2, integral, esDerivada, esAntiderivada, limite, limiteInf, criticos, inflexiones, ceros, extremosLocales,
-  extremosEn, riemann, equivXY, salvoC, PI: Math.PI, E: Math.E, sqrt: Math.sqrt, ln: Math.log,
+  extremosEn, riemann, equivXY, pendImplicita, esImplicita, salvoC, PI: Math.PI, E: Math.E, sqrt: Math.sqrt, ln: Math.log,
   sen: Math.sin, cos: Math.cos, tan: Math.tan, atan: Math.atan, exp: Math.exp };
 
 export function comprobar(expr, R, contexto) {
