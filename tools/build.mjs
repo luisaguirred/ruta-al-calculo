@@ -57,7 +57,7 @@ function argumentos(s) {
     if (m[1]) a[m[1]] = m[3] !== undefined ? m[3] : m[2];
     else a._.push(m[5] !== undefined ? m[5] : m[4]);
   }
-  a.titulo = a._.join(' ');
+  if (a.titulo === undefined) a.titulo = a._.join(' ');
   return a;
 }
 
