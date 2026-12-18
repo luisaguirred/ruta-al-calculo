@@ -20,7 +20,11 @@ autoevaluación que dice si ya se puede pasar al siguiente.
 - [x] Escribir los bloques **8 (cálculo diferencial)** y **9 (cálculo integral)** completos,
       con sus autoevaluaciones (18 dic 2026). Respuestas comprobadas por el generador.
       Sus casillas siguen sin marcar abajo porque **falta que el maestro los revise**.
-- [ ] Siguiente: lo que el maestro decida (bases, bloques 1 a 7; o ingeniería, bloques 10 a 18).
+- [x] Escribir los bloques **7 (límites y continuidad)** y **1 (álgebra)** completos, con sus
+      autoevaluaciones (18 dic 2026). También pendientes de revisión del maestro.
+- [ ] Siguiente: las bases que faltan, empezando por las que más cita el cálculo
+      (2.2, 3.9, 3.10, 4.5, 5.5, 5.7); luego el resto de los bloques 2 a 6, el diagnóstico (0)
+      y después ingeniería (10 a 18).
 
 ## 0. Diagnóstico
 - [ ] Examen de diagnóstico por bloque: recomienda por dónde empezar.

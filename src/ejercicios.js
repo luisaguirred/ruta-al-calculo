@@ -75,7 +75,11 @@
     }
     if (tipo === 'expresion') {
       Mate.compilar(inps[0].value, d.vars);
-      return { ok: Mate.equivalentes(inps[0].value, d.r, d.vars), msg: '' };
+      var igual = Mate.equivalentes(inps[0].value, d.r, d.vars);
+      // Equivalente pero sin la forma pedida (p. ej. sin factorizar): se avisa y no cuenta como intento.
+      var aviso = igual && d.forma ? Mate.revisarForma(inps[0].value, d.forma, d.r, d.vars) : '';
+      if (aviso) throw Object.assign(new Error(aviso), { mate: true });
+      return { ok: igual, msg: '' };
     }
     if (tipo === 'antiderivada') {
       Mate.analizar(inps[0].value, ['x', 'C', 'c']);

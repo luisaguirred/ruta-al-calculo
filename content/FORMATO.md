@@ -48,6 +48,10 @@ Todos empiezan con `:::tipo argumentos` y terminan con una línea `:::`.
     - `expresion`: expresión en x; se acepta cualquier forma equivalente. Si la forma importa,
       usa `campos` (por ejemplo, pedir a, h, k).
       Con `@variables x, y` la expresión puede llevar también y (derivación implícita).
+      `@forma factorizada 3` (al menos 3 factores con variable y sin factor común pendiente),
+      `@forma desarrollada` o `@forma simple` exigen además esa forma; si es equivalente pero no
+      la tiene, se avisa sin contar el intento. Pon la expresión del enunciado en
+      `@verificar equiv(R, "…")`: el generador comprueba que copiarla no pase como respuesta.
     - `antiderivada`: se acepta cualquier antiderivada correcta, con o sin `+C`.
     - `limite`: un número, `infinito`, `-infinito` o `no existe` (en `@verificar`, `R` vale
       el número, `"inf"`, `"-inf"` o `"ne"`).

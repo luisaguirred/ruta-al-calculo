@@ -99,7 +99,12 @@ function respuestaDe(ej, ctx) {
     case 'expresion': {
       const vars = (ej.meta.variables || 'x').split(/\s*,\s*/);
       Mate.analizar(r, vars);
-      return { R: r, datos: { r, vars } };
+      const forma = ej.meta.forma;
+      if (forma) { const av = Mate.revisarForma(r, forma, r, vars); if (av) throw new Error(`${ctx}: la respuesta no cumple @forma: ${av}`); }
+      // El enunciado copiado tal cual (equiv(R, "…")) no debe pasar como respuesta.
+      const orig = forma && (ej.meta.verificar || '').match(/equiv(?:XY)?\(R, "([^"]+)"\)/);
+      if (orig && !Mate.revisarForma(orig[1], forma, r, vars)) throw new Error(`${ctx}: @forma ${forma} acepta la expresión original «${orig[1]}» sin trabajarla`);
+      return { R: r, datos: forma ? { r, vars, forma } : { r, vars } };
     }
     case 'antiderivada': Mate.analizar(r, ['x', 'C', 'c']); return { R: r, datos: { r } };
     case 'limite': {
