@@ -9,7 +9,11 @@
     tan: Math.tan, ln: Math.log, log: function (v) { return Math.log10(v); },
     abs: Math.abs, exp: Math.exp, arcsen: Math.asin, arcsin: Math.asin,
     arccos: Math.acos, arctan: Math.atan, sec: function (v) { return 1 / Math.cos(v); },
-    csc: function (v) { return 1 / Math.sin(v); }, cot: function (v) { return 1 / Math.tan(v); }
+    csc: function (v) { return 1 / Math.sin(v); }, cot: function (v) { return 1 / Math.tan(v); },
+    senh: Math.sinh, sinh: Math.sinh, cosh: Math.cosh, tanh: Math.tanh,
+    sech: function (v) { return 1 / Math.cosh(v); }, csch: function (v) { return 1 / Math.sinh(v); },
+    coth: function (v) { return 1 / Math.tanh(v); },
+    arcsenh: Math.asinh, arcsinh: Math.asinh, arccosh: Math.acosh, arctanh: Math.atanh
   };
   var NOMBRES_F = Object.keys(FUNCIONES).sort(function (a, b) { return b.length - a.length; });
   var CONSTANTES = { pi: Math.PI, 'π': Math.PI, e: Math.E };
@@ -139,7 +143,11 @@
 
   var TEX_F = { sqrt: null, raiz: null, sen: '\\operatorname{sen}', sin: '\\operatorname{sen}', cos: '\\cos',
     tan: '\\tan', ln: '\\ln', log: '\\log', exp: '\\exp', arcsen: '\\operatorname{arcsen}',
-    arcsin: '\\operatorname{arcsen}', arccos: '\\arccos', arctan: '\\arctan', sec: '\\sec', csc: '\\csc', cot: '\\cot' };
+    arcsin: '\\operatorname{arcsen}', arccos: '\\arccos', arctan: '\\arctan', sec: '\\sec', csc: '\\csc', cot: '\\cot',
+    senh: '\\operatorname{senh}', sinh: '\\operatorname{senh}', cosh: '\\cosh', tanh: '\\tanh',
+    sech: '\\operatorname{sech}', csch: '\\operatorname{csch}', coth: '\\coth',
+    arcsenh: '\\operatorname{arcsenh}', arcsinh: '\\operatorname{arcsenh}', arccosh: '\\operatorname{arccosh}',
+    arctanh: '\\operatorname{arctanh}' };
 
   function tex(n) {
     if (n.num !== undefined) return n.s;

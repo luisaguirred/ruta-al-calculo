@@ -47,6 +47,10 @@ Todos empiezan con `:::tipo argumentos` y terminan con una línea `:::`.
     - `conjunto`: valores en cualquier orden (raíces); `@respuesta ninguna` si no hay.
     - `expresion`: expresión en x; se acepta cualquier forma equivalente. Si la forma importa,
       usa `campos` (por ejemplo, pedir a, h, k).
+      Con `@variables x, y` la expresión puede llevar también y (derivación implícita).
+    - `antiderivada`: se acepta cualquier antiderivada correcta, con o sin `+C`.
+    - `limite`: un número, `infinito`, `-infinito` o `no existe` (en `@verificar`, `R` vale
+      el número, `"inf"`, `"-inf"` o `"ne"`).
     - `opcion`: `@opciones` y líneas `- [x] correcta` / `- [ ] incorrecta` (varias [x] = casillas).
     - `punto`: arrastrar en la gráfica; `@funcion`, `@ventana`, `@inicio x,y`, `@respuesta x; y`, `@paso 0.5`.
 
@@ -55,4 +59,20 @@ Expresión de JavaScript que debe dar verdadero. `R` es la respuesta escrita (n�
 ordenada, texto de la expresión o texto de la opción correcta). Ayudas numéricas, independientes
 de la solución escrita: `F("expr")(x)`, `vertice("expr")`, `raices("expr")`, `coefs("expr")`,
 `esCuadratica`, `disc(a,b,c)`, `equiv(e1,e2)`, `pasaPor(expr,x,y)`, `cerca(a,b[,tol])`.
-Se pueden añadir más en `tools/verificar.mjs` para otros temas (límites, derivadas, integrales…).
+Para cálculo: `deriv(e,x)`, `deriv2(e,x)`, `esDerivada(R,f[,lo,hi])` (R es la derivada de f),
+`esAntiderivada(R,f[,lo,hi])`, `integral(e,a,b)`, `riemann(e,a,b,n,'izq'|'der'|'medio')`,
+`limite(e,a[,lado])`, `limiteInf(e[,signo])`, `criticos`, `inflexiones`, `extremosLocales(e)`,
+`extremosEn(e,a,b)`, `pendImplicita(F,x,y)`, `esImplicita(R,F)`, `PI`, `E`.
+Las expresiones admiten también `senh`, `cosh`, `tanh`, `sech`, `csch`, `coth` y `arcsenh`,
+`arccosh`, `arctanh`. Se pueden añadir más ayudas en `tools/verificar.mjs`.
+
+Una línea `@verificar` dentro de un `:::ejemplo` también se comprueba (no se muestra).
+Conviene que repita el cálculo por otro camino, no que copie la respuesta escrita.
+
+## Autoevaluación de bloque
+Página solo con preguntas `nivel=auto` (ver 8.15 y 9.14): un caso y una pregunta por tema, y
+`@repasar` apunta a un título de la sección «Qué repasar», que enlaza al tema.
+
+## Probar
+Con `docs/` servido en el puerto 8080: `node tools/probar.cjs [filtro]` abre cada tema, contesta
+todos los ejercicios y revisa las gráficas y los errores de consola.

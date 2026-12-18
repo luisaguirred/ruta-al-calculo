@@ -56,8 +56,9 @@
       var t = datos.temas[li.dataset.tema];
       var est = li.querySelector('.estado');
       if (!t) { est.textContent = 'sin empezar'; return; }
-      var s = RAC.estadoTema(t, +li.dataset.total, +li.dataset.auto);
+      var s = RAC.estadoTema(t, +li.dataset.total, +li.dataset.auto, +li.dataset.umbral);
       if (s.dominado) { est.textContent = 'dominado'; li.classList.add('dominado'); }
+      else if (!s.total) est.textContent = s.autoResp + ' de ' + s.totalAuto + ' preguntas';
       else est.textContent = s.bien + ' de ' + s.total + ' ejercicios';
     });
     if (datos.ultimo) {

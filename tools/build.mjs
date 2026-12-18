@@ -159,6 +159,7 @@ function renderTema(archivo, mapaTemas) {
   const ctx = path.basename(archivo);
   const { meta, cuerpo } = frontMatter(fs.readFileSync(archivo, 'utf8'));
   const casos = meta.casos || [];
+  const coberturaAuto = {};
   const cobertura = Object.fromEntries(casos.map((c) => [c.id, []]));
   const graficas = [];
   const ejercicios = [];
@@ -238,6 +239,7 @@ ${args.titulo ? `<h4>${inline(args.titulo)}</h4>` : ''}<div class="tablero" id="
       for (const c of sus) {
         if (!cobertura[c]) throw new Error(`${w}: el caso «${c}» no está en la lista casos: del tema`);
         if (ej.nivel !== 'auto') cobertura[c].push(ej.id);
+        else coberturaAuto[c] = (coberturaAuto[c] || []).concat(ej.id);
       }
       cont[ej.nivel]++;
       const etiqueta = `${NIVELES[ej.nivel]} ${cont[ej.nivel]}`;
@@ -258,6 +260,8 @@ ${args.titulo ? `<h4>${inline(args.titulo)}</h4>` : ''}<div class="tablero" id="
     throw new Error(`${where}: bloque desconocido`);
   }
 
+  // En las autoevaluaciones de bloque (solo preguntas «auto») esas preguntas sí cuentan como cobertura.
+  if (ejercicios.length && ejercicios.every((e) => e.nivel === 'auto')) Object.assign(cobertura, coberturaAuto);
   // La tabla de casos se arma al final, cuando ya se leyeron todos los ejercicios.
   for (const s of secciones) s.html = s.html.map((h) => (typeof h === 'function' ? h() : h));
   const sinCubrir = casos.filter((c) => !cobertura[c.id].length);
@@ -336,7 +340,8 @@ function main() {
     const t = mapa[id];
     if (!t.fuente) continue;
     const r = renderTema(path.join(dirTemas, t.fuente), Object.fromEntries(Object.entries(mapa).map(([k, v]) => [k, { ...v, archivo: v.archivo ? v.archivo : null }])));
-    resumenTemas[id] = { archivo: t.archivo, total: r.ejercicios.filter((e) => e.nivel !== 'auto').length, auto: r.ejercicios.filter((e) => e.nivel === 'auto').length };
+    resumenTemas[id] = { archivo: t.archivo, total: r.ejercicios.filter((e) => e.nivel !== 'auto').length, auto: r.ejercicios.filter((e) => e.nivel === 'auto').length,
+      umbral: +((/class="auto-resumen" data-umbral="([\d.]+)"/.exec(r.secciones.map((x) => [].concat(x.html).join('')).join('')) || [])[1] || 0.8) };
     const i = orden.indexOf(id);
     const ant = mapa[orden[i - 1]], sig = mapa[orden[i + 1]];
     const nav = (x, rotulo) => (x ? (x.archivo ? `<a href="${x.archivo}">${rotulo}: ${x.id} ${esc(x.titulo)}</a>` : `<span class="pendiente">${rotulo}: ${x.id} ${esc(x.titulo)} (aún no escrito)</span>`) : '<span></span>');
@@ -373,7 +378,7 @@ ${g.bloques.map((b) => `<details class="bloque"${b.temas.some((t) => mapa[t.id].
 <ul class="temas">${b.temas.map((t) => {
     const x = mapa[t.id];
     return x.archivo
-      ? `<li class="listo" data-tema="${x.archivo.replace(/\.html$/, '')}" data-total="${resumenTemas[t.id].total}" data-auto="${resumenTemas[t.id].auto}"><a href="temas/${x.archivo}"><span class="num">${t.id}</span> ${esc(t.titulo)}</a><span class="estado"></span></li>`
+      ? `<li class="listo" data-tema="${x.archivo.replace(/\.html$/, '')}" data-total="${resumenTemas[t.id].total}" data-auto="${resumenTemas[t.id].auto}" data-umbral="${resumenTemas[t.id].umbral}"><a href="temas/${x.archivo}"><span class="num">${t.id}</span> ${esc(t.titulo)}</a><span class="estado"></span></li>`
       : `<li class="pendiente"><span class="num">${t.id}</span> ${esc(t.titulo)}<span class="estado">aún no escrito</span></li>`;
   }).join('')}</ul></details>`).join('\n')}</section>`).join('\n');
   const totalTemas = orden.length, hechos = Object.keys(resumenTemas).length;

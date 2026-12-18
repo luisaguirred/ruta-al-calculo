@@ -13,9 +13,9 @@ computadora, también sin internet.
 - El temario y el estado de cada tema están en **PLAN.md**. Mantenerlo al día al terminar algo.
 
 ## Decisiones ya tomadas (17 de diciembre de 2026)
-- **Publicación:** GitHub Pages, gratis. Repositorio público en la cuenta `luisaguirred`
-  (aún NO creado en GitHub; crearlo solo cuando el maestro lo confirme, con
-  `gh repo create luisaguirred/ruta-al-calculo --public --source . --push` y activar Pages).
+- **Publicación:** GitHub Pages, gratis. Repositorio público
+  https://github.com/luisaguirred/ruta-al-calculo (creado el 17 de diciembre de 2026); Pages
+  publica `docs/` de `main` en https://luisaguirred.github.io/ruta-al-calculo/.
 - **Sitio estático, sin servidor ni cuentas.** El avance se guarda en el navegador
   (`localStorage`); no se sincroniza entre dispositivos (el maestro lo sabe y lo aceptó).
   Si después lo pide: exportar/importar avance en un archivo.

@@ -15,7 +15,12 @@ autoevaluación que dice si ya se puede pasar al siguiente.
 - [ ] Tema de muestra **3.4 Funciones cuadráticas**: escrito (6 gráficas, 11 ejemplos,
       33 ejercicios + 6 de autoevaluación, 24 casos cubiertos, todo comprobado).
       **Falta que el maestro lo revise** (estilo, profundidad, tipo de ejercicios).
-- [ ] Crear el repositorio en GitHub y activar GitHub Pages (cuando el maestro lo confirme).
+- [x] Repositorio https://github.com/luisaguirred/ruta-al-calculo y GitHub Pages
+      https://luisaguirred.github.io/ruta-al-calculo/ (17 dic 2026).
+- [x] Escribir los bloques **8 (cálculo diferencial)** y **9 (cálculo integral)** completos,
+      con sus autoevaluaciones (18 dic 2026). Respuestas comprobadas por el generador.
+      Sus casillas siguen sin marcar abajo porque **falta que el maestro los revise**.
+- [ ] Siguiente: lo que el maestro decida (bases, bloques 1 a 7; o ingeniería, bloques 10 a 18).
 
 ## 0. Diagnóstico
 - [ ] Examen de diagnóstico por bloque: recomienda por dónde empezar.
